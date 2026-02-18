@@ -1,25 +1,26 @@
-### Employee Management Application
+### Employee Management App
 
-Java full-stack Employee Management application built using Spring Boot, REST APIs, PostgreSQL/MySQL, HTML, CSS, and JavaScript.
+A simple **Employee Management System** built using **Java Spring Boot** that allows users to manage employee records efficiently.
 
----
+This application provides basic CRUD operations such as adding, viewing, updating, and deleting employee details. It uses Spring Boot for backend development and connects to a database to store employee information securely.
 
-### Features
+#### Features
 
-Create new employees
-Update employee details
-Delete employees
-View employee list
-Input validation and exception handling
+* Add new employee
+* View employee list
+* Update employee details
+* Delete employee
+* REST API based backend
+* Database integration
 
----
+#### Tech Stack
 
-### Tech Stack
+* Java
+* Spring Boot
+* Spring Data JPA
+* MySQL (or H2)
+* Maven/Gradle
 
-Java
-Spring Boot
-Spring Data JPA
-PostgreSQL / MySQL
-HTML
-CSS
-JavaScript
+#### Purpose
+
+This project is created for learning and demonstrating backend development skills using Java and Spring Boot.
